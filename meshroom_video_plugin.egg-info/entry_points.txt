@@ -1,0 +1,2 @@
+[console_scripts]
+meshroom-video = meshroom_video_plugin:main

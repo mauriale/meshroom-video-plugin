@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+meshroom_video_plugin/__init__.py
+meshroom_video_plugin/meshroom_video_plugin.py
+meshroom_video_plugin.egg-info/PKG-INFO
+meshroom_video_plugin.egg-info/SOURCES.txt
+meshroom_video_plugin.egg-info/dependency_links.txt
+meshroom_video_plugin.egg-info/entry_points.txt
+meshroom_video_plugin.egg-info/requires.txt
+meshroom_video_plugin.egg-info/top_level.txt
